@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width="device-width, initial scale="1">
+<title>EduPortal – Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo"><span>E</span> EduPortal</div>
+    <div class="nav-label">MENU</div>
+    <nav class="nav">
+      <a href="dashboard.html" class="active"><i>▦</i> Dashboard</a>
+      <a href="courses.html"><i>☰</i> My Courses</a>
+      <a href="assignments.html"><i>✓</i> Assignments</a>
+      <a href="Schedule.html"><i>▣</i> Schedule</a>
+      <a href="certificates.html"><i>♢</i> Certificates</a>
+    </nav>
+    <div class="account">
+      <div class="nav-label">ACCOUNT</div>
+      <nav class="nav">
+        <a href="settings.html"><i>⚙</i> Settings</a>
+        <a href="logout.html" class="logout"><i>⎋</i> Logout</a>
+      </nav>
+    </div>
+    <div class="help">
+      <div class="q">?</div>
+      <h4>Need Help?</h4>
+      <p>Contact our support team if you have any questions</p>
+     <a href="mailto:support@eduportal.com" class="support-btn"> Contact support </a>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div>
+        <div class="date">Sunday, October 4</div>
+        <h1>Welcome back, John 👋</h1>
+        <p>Here's what's happening with your learning today</p>
+      </div>
+      <div class="user">
+        <div class="bell">🔔</div>
+        <div class="avatar">JD</div>
+        <div class="user-info"><b>John Daniel</b><small>Student</small></div>
+      </div>
+    </header>
+
+    <section class="stats">
+      <div class="stat">
+        <div class="stat-top"><div class="icon">📚</div><span class="badge">+2 this month</span></div>
+        <strong>6</strong><span>Enrolled Courses</span>
+      </div>
+      <div class="stat">
+        <div class="stat-top"><div class="icon">✓</div><span class="badge">75%</span></div>
+        <strong>24</strong><span>Lessons Completed</span>
+      </div>
+      <div class="stat">
+        <div class="stat-top"><div class="icon">⏱</div><span class="badge">+4.5 hrs</span></div>
+        <strong>32h</strong><span>Learning Time</span>
+      </div>
+      <div class="stat">
+        <div class="stat-top"><div class="icon">🏆</div><span class="badge">Excellent</span></div>
+        <strong>92%</strong><span>Average Score</span>
+      </div>
+    </section>
+
+    <div class="content">
+      <section>
+        <div class="section-head">
+          <div><h2>Continue Learning</h2><p>Pick up where you left off</p></div>
+          <a href="courses.html" class="view-all">View all</a>
+        </div>
+
+        <article class="course">
+          <div class="thumb dev">&lt;/&gt;</div>
+          <div class="course-body">
+            <div class="tag">DEVELOPMENT</div>
+            <h3>Frontend Web Development</h3>
+            <p class="desc">Master HTML, CSS and JavaScript by building real-world projects.</p>
+            <div class="progress-row"><span>Course progress</span><b>72%</b></div>
+            <div class="bar"><i style="width:72%"></i></div>
+            <div class="course-foot"><span>18 of 25 lessons</span><a href="course-frontend.html" class="btn">Continue →<a>
+          </div>
+        </article>
+
+        <article class="course">
+          <div class="thumb ui">UI</div>
+          <div class="course-body">
+            <div class="tag">DESIGN</div>
+            <h3>UI/UX Design Fundamentals</h3>
+            <p class="desc">Learn how to design beautiful and user-friendly digital products.</p>
+            <div class="progress-row"><span>Course progress</span><b>40%</b></div>
+            <div class="bar"><i style="width:40%"></i></div>
+            <div class="course-foot"><span>8 of 20 lessons</span><a href="course-uiux.html" class="btn">Continue →</a></div>
+          </div>
+        </article>
+      </section>
+
+      <aside>
+        <div class="panel">
+          <div class="section-head" style="margin-bottom:4px">
+            <h2>Upcoming</h2><a href="schedule.html" class="view-all">View all</a>
+          </div>
+          <div class="event">
+            <div class="day">06<small>OCT</small></div>
+            <div><b>CSS Flexbox &amp; Grid</b><span>10:00 AM – 12:00 PM</span></div>
+          </div>
+          <div class="event">
+            <div class="day">08<small>OCT</small></div>
+            <div><b>JavaScript Basics</b><span>2:00 PM – 4:00 PM</span></div>
+          </div>
+          <div class="event">
+            <div class="day">12<small>OCT</small></div>
+            <div><b>Responsive Design</b><span>11:00 AM – 1:00 PM</span></div>
+          </div>
+        </div>
+
+        <div class="assignment">
+          <div>📄</div>
+          <div class="tag">ASSIGNMENT</div>
+          <h3>Build a Registration Page</h3>
+          <p>Due October 10</p>
+          <a href="#">View assignment</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+</div>
+</body>
+</html>
