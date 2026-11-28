@@ -19,7 +19,7 @@
   }
   button { font: inherit; cursor: pointer; border: 0; }
 
-  /* ---------- SIDEBAR ---------- */
+  
   .sidebar {
     width: 250px;
     flex-shrink: 0;
@@ -56,7 +56,6 @@
   }
   .help button { margin-top: 12px; background: #fff; color: var(--purple); padding: 7px 14px; border-radius: 6px; font-size: 12px; font-weight: 600; }
 
-  /* ---------- MAIN ---------- */
   .main { flex: 1; min-width: 0; padding: 24px 32px; }
   .topbar { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 24px; }
   .topbar-left { display: flex; gap: 14px; align-items: flex-start; }
@@ -114,12 +113,12 @@
   .assignment p { font-size: 11px; opacity: .7; margin-bottom: 14px; }
   .assignment button { width: 100%; background: #fff; color: var(--dark); padding: 10px; border-radius: 6px; font-weight: 600; font-size: 12px; }
 
-  /* ---------- RESPONSIVE ---------- */
+
   @media (max-width: 900px) {
     .grid { grid-template-columns: 1fr; }
   }
   @media (max-width: 768px) {
-    /* sidebar floats over the page on phones */
+    
     .sidebar { position: fixed; inset: 0 auto 0 0; z-index: 100; margin-left: 0 !important; }
     .sidebar { transform: translateX(-100%); }   /* hidden by default */
     .sidebar.show { transform: translateX(0); }  /* visible when .show is added */
