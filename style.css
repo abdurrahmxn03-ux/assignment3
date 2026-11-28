@@ -112,20 +112,23 @@
   .assignment h3 { font-size: 16px; margin: 4px 0; }
   .assignment p { font-size: 11px; opacity: .7; margin-bottom: 14px; }
   .assignment button { width: 100%; background: #fff; color: var(--dark); padding: 10px; border-radius: 6px; font-weight: 600; font-size: 12px; }
-
-
+  .overlay{ position: fixed; inset: 0; display:none ; background: rgba(0,0,0,0.5); z-index: 998;}
+   
   @media (max-width: 900px) {
     .grid { grid-template-columns: 1fr; }
   }
   @media (max-width: 768px) {
     
     .sidebar { position: fixed; inset: 0 auto 0 0; z-index: 100; margin-left: 0 !important; }
-    .sidebar { transform: translateX(-100%); }   /* hidden by default */
-    .sidebar.show { transform: translateX(0); }  /* visible when .show is added */
+    .sidebar { transform: translateX(-100%); }   
+    .sidebar.show { transform: translateX(0); }  
     .menu-btn { display: block; }
     .close-btn { display: block; }
     .main { padding: 20px 16px; }
+     .overlay.show{ display: block; margin-left: 250px; }
     .user div { display: none; }
     .course { flex-direction: column; }
     .thumb { width: 100%; height: 90px; }
+    
   }
+  

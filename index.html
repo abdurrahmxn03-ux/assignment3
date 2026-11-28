@@ -7,7 +7,9 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="overlay" id="overlay"></div>
 <aside class="sidebar" id="sidebar">
+ 
   <div class="sidebar-top">
     <div class="logo"><span>E</span> EduPortal</div>
     <button class="close-btn" id="cancel-btn" aria-label="Close menu">✕</button>
@@ -112,11 +114,14 @@
   const menuBtn = document.getElementById("menu-btn")
   const closeBtn = document.getElementById("cancel-btn")
   const sidebar = document.getElementById("sidebar")
+  const overlay = document.getElementById("overlay")
   function toggleSidebar() {
     sidebar.classList.toggle("show")
+    overlay.classList.toggle("show")
   }
   menuBtn.addEventListener("click", toggleSidebar)
   closeBtn.addEventListener("click", toggleSidebar)
+  overlay.addEventListener("click", toggleSidebar)
 </script>
 </body>
 </html>
